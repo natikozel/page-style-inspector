@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Privacy policy – Page Style Inspector</title><style>body{font:16px/1.6 system-ui,sans-serif;max-width:44rem;margin:2rem auto;padding:0 1rem;color:#1a1a1a}h1{font-size:1.6rem}h2{font-size:1.15rem;margin-top:2rem}code{background:#f0f0f0;padding:0 .25em;border-radius:3px}@media(prefers-color-scheme:dark){body{background:#151515;color:#e6e6e6}code{background:#2a2a2a}a{color:#8ab4f8}}</style></head><body>
+<h1>Privacy policy – Page Style Inspector</h1>
+<p>Version 0.1.0 of the Chrome extension. Effective 14 December 2026. Publisher: Netanel Kozel. Contact: <a href="mailto:cwsnatikozel@gmail.com">cwsnatikozel@gmail.com</a>.</p>
+<h2>In short</h2>
+<p>Page Style Inspector reads the page you are looking at, on your computer, only after you click its icon or press its shortcut, and only to show you that page's styles. Nothing it reads is stored, and nothing is ever sent anywhere: the extension makes no network requests and has no server.</p>
+<h2>What it reads, and why</h2>
+<p>When you open it on a tab, and only on that tab, until you close it:</p>
+<ul><li><strong>The page's content and styles</strong> ("website content"): for the element under your pointer, its tag, id and class names, its computed fonts, colours, sizes and spacing; for the page lists, the colours, fonts, image addresses and inline SVG drawings used on the page, including frames from the same site. To show images in the list it draws the pixels the page has already loaded; to tell which font is really drawn it draws a short sample text on a hidden canvas and compares the pixels. All of this happens in your browser and is discarded when you close the panel.</li><li><strong>Your pointer and a few keys</strong> ("user activity"): the pointer's position, your clicks on the page, scrolling, and the keys C, Esc and the arrow keys, so it knows which element to show and which action you asked for. While it is open, a click on the page selects an element instead of following a link. Letters and arrow keys you type into the page's own fields are left alone; Esc always unpins or closes the inspector. Nothing is recorded.</li></ul>
+<p>It does not read the page's address, your browsing history, other tabs, form contents you type, cookies, passwords or any account.</p>
+<h2>What it keeps</h2>
+<p>Two display settings, in Chrome's local extension storage on your computer: which side the panel sits on, and the colour format you chose (HEX, RGB or HSL). Nothing else is stored.</p>
+<h2>What leaves your computer</h2>
+<p>Nothing. The extension contains no analytics, no error reporting, no ads and no third-party code, and it has no server. Two things happen only when you ask for them:</p>
+<ul><li><strong>Copy</strong>: when you click a value, "Copy CSS", "Copy URL" or "Copy SVG", or press C, that text is put on your clipboard.</li><li><strong>Open</strong>: when you click "Open" next to an image, Chrome opens that image's address in a new tab, as if you had clicked a link on the page.</li></ul>
+<h2>Sharing and selling</h2>
+<p>No data is sold, shared or transferred to anyone. Nothing is used for advertising, credit or lending decisions, or any purpose other than showing you the page's styles.</p>
+<p>The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+<h2>Permissions</h2>
+<ul><li><code>activeTab</code>: access to the tab where you clicked the icon, at that moment only.</li><li><code>scripting</code>: to show the inspector's panel on that tab.</li><li><code>storage</code>: to keep the two display settings above.</li></ul>
+<h2>Changes</h2>
+<p>If a version changes what is read, kept or sent, this page will say so before that version is published, with a new effective date.</p>
+</body></html>
